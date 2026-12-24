@@ -1,16 +1,14 @@
-## Hi there 👋
+# Morning, I'm IronBeagle93 🍵
 
-<!--
-**IronBeagle93/IronBeagle93** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Build engineer who big on puzzles
 
-Here are some ideas to get you started:
+**What are you working on right now?**
+Exploring developer tooling; Learning PHP and Zig.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you work with?**
+Python & SQL, SQL, Go & PostgreSQL, Swift & iOS, SQL & PostgreSQL.
+
+**Any fun fact?**
+I have rewritten this README more than once.
+
+_Have a good one!_
